@@ -2,7 +2,7 @@
 
 ### 🚀 Full-Stack Developer | 📱 Mobile App Developer | 🎮 Gamer & Content Creator
 
-I’m a Computer Science graduate and software developer passionate about building
+I'm a Computer Science graduate and software developer passionate about building
 modern web applications, mobile apps, backend systems, and developer-focused
 solutions.
 
@@ -16,6 +16,7 @@ full-stack systems to gaming platforms and personal projects.
 - 🎓 Computer Science graduate focused on building real-world software.
 - 💻 Full-stack developer interested in modern web technologies and scalable backend systems.
 - 📱 Building mobile applications with **React Native / Expo** and **Flutter**.
+- 🖥️ Building desktop applications with **JavaFX** and **Java**.
 - ⚙️ Working with **Node.js, Express, MongoDB**, and REST APIs.
 - ☁️ Interested in **serverless architectures, automation, deployment, and scalable systems**.
 - 🐳 Exploring **Docker** and modern development workflows.
@@ -29,6 +30,7 @@ full-stack systems to gaming platforms and personal projects.
 
 🌐 Web Applications  
 📱 Mobile Applications  
+🖥️ Desktop Applications  
 ⚙️ Backend & REST APIs  
 🗄️ Database-driven Systems  
 ☁️ Cloud & Serverless Applications  
@@ -56,6 +58,12 @@ full-stack systems to gaming platforms and personal projects.
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
+## 🖥️ Desktop Development
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat&logo=java&logoColor=white)
+![FXML](https://img.shields.io/badge/FXML-FF6F00?style=flat&logo=xml&logoColor=white)
+
 ## ⚙️ Backend & Database
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
@@ -70,6 +78,7 @@ full-stack systems to gaming platforms and personal projects.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![EAS](https://img.shields.io/badge/Expo_EAS-1B1F23?style=flat&logo=expo&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
 ## 🎨 Design & Product
 
@@ -79,6 +88,28 @@ full-stack systems to gaming platforms and personal projects.
 ---
 
 # 🚀 Featured Projects
+
+## 🏫 InstituX — Institute Management System
+
+A modern desktop **Institute Management System** built with **JavaFX**, designed
+to manage students, teachers, attendance, fees, grades, and reports — all in one
+clean, distraction-free interface.
+
+### ✨ Highlights
+
+- 🎨 **Eye-comfort UI** — muted, warm palette designed to reduce eye strain
+- 🌗 **Light / Dark theme toggle** — switch instantly from the header
+- 🧭 **Sidebar navigation** — Dashboard, Students, Teachers, Attendance, Fees, Grades, Reports, Settings, Profile, Logout
+- 🖼 **Custom logo** support in the header
+- 🧩 **FXML + CSS separation** — clean MVC architecture
+- 📐 **Responsive layout** — scales gracefully with the window
+
+**Tech:** Java • JavaFX • FXML • CSS • MVC
+
+🔗 **Repository:**  
+https://github.com/SachinthaWijerathne/institux
+
+---
 
 ## 📱 GPA Calculator
 
@@ -135,30 +166,11 @@ online presence.
 
 - ⚡ Modern web architecture
 - 🎨 Responsive UI
-- 👥 Player/community presentation
-- 🎮 Gaming content
 - 📢 Community promotion
 - ☁️ Production deployment
 
 > Client project — company/client identity and proprietary information are
 > intentionally excluded from this portfolio.
-
----
-
-# 🎮 Gaming & Content Creation
-
-Outside software development, I'm also a gamer and I'm interested in building
-a presence around gaming and live content.
-
-🎮 Gaming  
-📺 YouTube  
-🔵 Facebook  
-🎥 Live Streaming  
-🏆 Competitive Gaming  
-🖥️ Gaming Technology
-
-I’m interested in combining my development skills with gaming by building
-gaming-related websites, tools, communities, and content.
 
 ---
 
@@ -169,6 +181,7 @@ I'm continuously expanding my skills in:
 - ⚛️ Advanced React / Next.js
 - 📱 React Native & Expo
 - 🦋 Flutter
+- 🖥️ Advanced JavaFX & desktop UI design
 - 🟢 Node.js backend architecture
 - 🐳 Docker & containerization
 - ☁️ Serverless architectures
@@ -196,6 +209,7 @@ I'm interested in:
 - 🚀 Freelance projects
 - 🌐 Web application development
 - 📱 Mobile application development
+- 🖥️ Desktop application development
 - 🤝 Open-source collaboration
 - 🎮 Gaming & technology collaborations
 
@@ -211,8 +225,7 @@ I'm interested in:
 💻 I build software.  
 📱 I build mobile apps.  
 🌐 I build web applications.  
-🎮 I play games.  
-📺 I create gaming content.  
+🖥️ I build desktop applications.  
 📚 I keep learning.  
 🚀 I keep building.
 
