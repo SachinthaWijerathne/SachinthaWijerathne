@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sachintha Wijerathne
 
-### 🚀 Full-Stack Developer | 📱 Mobile App Developer | 🎮 Gamer & Content Creator
+### 🚀 Full-Stack Developer | 📱 Mobile App Developer | 🖥️ Desktop App Developer
 
 I'm a Computer Science graduate and software developer passionate about building
 modern web applications, mobile apps, backend systems, and developer-focused
@@ -21,7 +21,6 @@ full-stack systems to gaming platforms and personal projects.
 - ☁️ Interested in **serverless architectures, automation, deployment, and scalable systems**.
 - 🐳 Exploring **Docker** and modern development workflows.
 - 🎨 Comfortable turning ideas and designs into functional user interfaces.
-- 🎮 Gamer and aspiring gaming content creator on **YouTube and Facebook**.
 - 📚 Always learning, experimenting, and building something new.
 
 ---
@@ -35,7 +34,6 @@ full-stack systems to gaming platforms and personal projects.
 🗄️ Database-driven Systems  
 ☁️ Cloud & Serverless Applications  
 🐳 Containerized Applications  
-🎮 Gaming & Community Platforms  
 🤖 Automation & Developer Tools
 
 ---
