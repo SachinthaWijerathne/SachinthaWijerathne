@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Sachintha Wijerathne
 
-### 🚀 Full-Stack Developer | 📱 Mobile App Developer | 🖥️ Desktop App Developer
-
 I'm a Computer Science under graduate and software developer passionate about building
 modern web applications, mobile apps, backend systems, and developer-focused
 solutions.
