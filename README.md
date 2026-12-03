@@ -49,8 +49,6 @@ full-stack systems to gaming platforms and personal projects.
 
 ## 📱 Mobile Development
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-1B1F23?style=flat&logo=expo&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
@@ -69,16 +67,13 @@ full-stack systems to gaming platforms and personal projects.
 
 ## ☁️ DevOps & Tools
 
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![EAS](https://img.shields.io/badge/Expo_EAS-1B1F23?style=flat&logo=expo&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
 ## 🎨 Design & Product
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Penpot](https://img.shields.io/badge/Penpot-4D4D4D?style=flat&logo=penpot&logoColor=00FFB9)
 
 ---
@@ -92,7 +87,6 @@ I'm continuously expanding my skills in:
 - 🦋 Flutter
 - 🖥️ Advanced JavaFX & desktop UI design
 - 🟢 Node.js backend architecture
-- 🐳 Docker & containerization
 - ☁️ Serverless architectures
 - 🔐 Authentication & application security
 - 🗄️ Database architecture
